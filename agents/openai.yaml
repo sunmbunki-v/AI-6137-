@@ -1,0 +1,4 @@
+interface:
+  display_name: "6137 世界修仙模拟"
+  short_description: "6137世界修仙沙盘：开局建卡、回合结算、随机事件、战斗全流程"
+  default_prompt: "用 $6137-world 开启6137世界修仙模拟，创建角色并开局。"
